@@ -1,0 +1,22 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="4dp">
+
+    <TextView
+        android:id="@+id/tvReceiptItemName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Apple x 2"
+        android:textColor="@color/secondary_text"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/tvReceiptItemPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:text="₹360"
+        android:textColor="@color/main_text"
+        android:textStyle="bold" />
+</RelativeLayout>

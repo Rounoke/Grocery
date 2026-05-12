@@ -1,0 +1,139 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="Delivery Address"
+            android:textColor="@color/main_text"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etBuilding"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="#FFD700"
+            android:hint="Building Number"
+            android:padding="10dp"
+            android:textColor="@color/main_text"
+            android:textColorHint="#888888" />
+
+        <EditText
+            android:id="@+id/etStreet"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="#FFD700"
+            android:hint="Street Name"
+            android:padding="10dp"
+            android:textColor="@color/main_text"
+            android:textColorHint="#888888" />
+
+        <EditText
+            android:id="@+id/etLocality"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="#FFD700"
+            android:hint="Locality"
+            android:padding="10dp"
+            android:textColor="@color/main_text"
+            android:textColorHint="#888888" />
+
+        <EditText
+            android:id="@+id/etPincode"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="#FFD700"
+            android:hint="Pincode"
+            android:inputType="number"
+            android:padding="10dp"
+            android:textColor="@color/main_text"
+            android:textColorHint="#888888" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"
+            android:text="Payment Method"
+            android:textColor="@color/main_text"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgPayment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbCOD"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:buttonTint="#FFD700"
+                android:text="Cash on Delivery (COD)"
+                android:textColor="@color/main_text" />
+
+            <RadioButton
+                android:id="@+id/rbOnline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:buttonTint="#FFD700"
+                android:text="Online Payment"
+                android:textColor="@color/main_text" />
+        </RadioGroup>
+
+        <RadioGroup
+            android:id="@+id/rgOnlineOptions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="30dp"
+            android:visibility="gone">
+
+            <RadioButton
+                android:id="@+id/rbPhonePe"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="PhonePe"
+                android:textColor="@color/main_text"
+                android:buttonTint="#FFD700"
+                android:drawablePadding="15dp"
+                android:paddingStart="10dp" />
+
+            <RadioButton
+                android:id="@+id/rbGPay"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Google Pay"
+                android:textColor="@color/main_text"
+                android:buttonTint="#FFD700"
+                android:drawablePadding="15dp"
+                android:paddingStart="10dp"/>
+        </RadioGroup>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/btnFinalPlaceOrder"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="#555555"
+            android:enabled="false"
+            android:text="PLACE ORDER"
+            android:textColor="#000000"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>
